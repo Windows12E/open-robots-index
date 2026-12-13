@@ -1,11 +1,11 @@
 # Open Upcoming & Shipping Robots Dataset
 
-> Structured JSON, CSV & Markdown hardware database tracking **65 humanoid robots, quadrupeds, dexterous hands, and desktop VLA arms** (42 shipping now, 23 upcoming/preorder/pilot). Updated **2026-12-12**.
+> Structured JSON, CSV & Markdown hardware database tracking **65 humanoid robots, quadrupeds, dexterous hands, and desktop VLA arms** (42 shipping now, 23 upcoming/preorder/pilot). Updated **2026-12-13**.
 
 **Interactive tools:**
 - [Live Filterable Robot Directory](https://r904.com/) — filter by category, DoF, price, shipping status, and leaks
-- [Humanoid & Field Robot ROI Calculator](https://r904.com/calculator/) — estimate payback months & effective hourly operating cost
-- [2027 Upcoming Robots Roadmap](https://r904.com/releases/2027/) · [Robots Under $25,000](https://r904.com/under/25000/) · [Interactive Compare](https://r904.com/compare/)
+- [Humanoid & Field Robot ROI & RaaS Calculator](https://r904.com/calculator/) — CapEx purchase vs. monthly RaaS payback including site integration cost
+- [Humanoid Height & Weight Scale Visualizer](https://r904.com/scale/) · [2027 Upcoming Robots](https://r904.com/releases/2027/) · [Under $25,000](https://r904.com/under/25000/) · [4-Way Compare](https://r904.com/compare/) · [Methodology](https://r904.com/methodology/)
 
 ## Complete Robot Specification Table
 
