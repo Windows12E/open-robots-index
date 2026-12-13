@@ -1,7 +1,7 @@
 {
   "site": "R904",
   "url": "https://r904.com",
-  "updatedDate": "2026-12-12",
+  "updatedDate": "2026-12-13",
   "count": 65,
   "units": [
     {
@@ -70,7 +70,7 @@
         "protection": "Soft 3D lattice polymer + knit"
       },
       "summary": "Ultra-lightweight 30 kg home humanoid wrapped in a compliant soft-body lattice polymer shell, offering direct consumer pre-orders and autonomous self-docking.",
-      "differentiator": "Half the weight of factory humanoids at 30 kg, pairing the Redwood generalist AI model with optional scheduled Expert Mode remote oversight for edge-case home chores.",
+      "differentiator": "Half the weight of factory humanoids at 30 kg (~8 kg single-arm / 25 kg carry / 70 kg lift ratings), pairing the Redwood generalist AI model with optional scheduled Expert Mode remote oversight.",
       "officialUrl": "https://www.1x.tech",
       "profileUrl": "https://r904.com/unit/1x-neo/",
       "imageUrl": "https://r904.com/images/units/1x-neo.webp",
@@ -415,7 +415,7 @@
       "shipWindow": "Shipping Now",
       "priceDisplay": "$4,900\u2013$6,270",
       "priceMinUsd": 4900,
-      "priceModel": "Direct Retail / DevKit",
+      "priceModel": "Direct Retail ($4.9K Air base; EDU SDK higher)",
       "targetBuyer": "Developer",
       "specs": {
         "dof": "20\u201326 DoF",
@@ -430,7 +430,7 @@
         "protection": "Lightweight polymer shell"
       },
       "summary": "Breakthrough sub-$5K lightweight bipedal humanoid weighing 29 kg with 20\u201326 DoF, making untethered full-body RL accessible to solo builders.",
-      "differentiator": "Lowest-cost commercial dynamic biped on the market \u2014 under $5K for a 29 kg untethered bipedal platform.",
+      "differentiator": "Lowest-cost commercial dynamic biped on the market \u2014 under $5K for the base Air hardware (note: full low-level RL/ROS 2 SDK control requires the EDU configuration).",
       "officialUrl": "https://www.unitree.com",
       "profileUrl": "https://r904.com/unit/unitree-r1/",
       "imageUrl": "https://r904.com/images/units/unitree-r1.webp",
